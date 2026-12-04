@@ -56,10 +56,6 @@ For each input file, `<input_name>_output.csv` is written with three columns:
 
 The script also plots the freezing trace for each video. The freezing ratio of each video is stored in `f_ratio_all`.
 
-## Example data
-
-`example_data/` contains a short DLC output file for testing. [Describe.]
-
 ## Notes and limitations
 
 - The scaling thresholds are data-driven and computed per video.
